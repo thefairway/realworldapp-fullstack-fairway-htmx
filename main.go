@@ -13,9 +13,9 @@ import (
 	"github.com/apple/foundationdb/bindings/go/src/fdb"
 	"github.com/err0r500/fairway"
 	"github.com/err0r500/fairway/dcb"
-	"github.com/err0r500/fairway-template/automate"
-	"github.com/err0r500/fairway-template/change"
-	"github.com/err0r500/fairway-template/view"
+	"github.com/thefairway/rwa/automate"
+	"github.com/thefairway/rwa/change"
+	"github.com/thefairway/rwa/view"
 )
 
 func main() {

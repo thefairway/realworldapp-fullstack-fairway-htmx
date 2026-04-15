@@ -5,9 +5,9 @@ import (
 	"log"
 
 	"github.com/err0r500/fairway"
-	"github.com/err0r500/fairway-template/automate"
-	"github.com/err0r500/fairway-template/event"
 	"github.com/err0r500/fairway/dcb"
+	"github.com/thefairway/rwa/automate"
+	"github.com/thefairway/rwa/event"
 )
 
 func init() {

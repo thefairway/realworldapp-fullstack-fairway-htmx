@@ -6,11 +6,11 @@ import (
 	"testing"
 
 	"github.com/err0r500/fairway"
-	"github.com/err0r500/fairway-template/crypto"
-	"github.com/err0r500/fairway-template/event"
-	"github.com/err0r500/fairway-template/view/login"
 	"github.com/err0r500/fairway/testing/given"
 	"github.com/stretchr/testify/assert"
+	"github.com/thefairway/rwa/crypto"
+	"github.com/thefairway/rwa/event"
+	"github.com/thefairway/rwa/view/login"
 )
 
 func TestLogin_Success(t *testing.T) {

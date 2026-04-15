@@ -5,10 +5,10 @@ import (
 	"net/http"
 
 	"github.com/err0r500/fairway"
-	"github.com/err0r500/fairway-template/crypto"
-	"github.com/err0r500/fairway-template/event"
-	"github.com/err0r500/fairway-template/view"
 	"github.com/err0r500/fairway/utils"
+	"github.com/thefairway/rwa/crypto"
+	"github.com/thefairway/rwa/event"
+	"github.com/thefairway/rwa/view"
 )
 
 func init() {

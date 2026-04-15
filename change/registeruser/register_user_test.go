@@ -9,12 +9,12 @@ import (
 	"time"
 
 	"github.com/err0r500/fairway"
-	"github.com/err0r500/fairway-template/change/registeruser"
-	"github.com/err0r500/fairway-template/crypto"
-	"github.com/err0r500/fairway-template/event"
 	"github.com/err0r500/fairway/testing/given"
 	"github.com/err0r500/fairway/testing/then"
 	"github.com/stretchr/testify/assert"
+	"github.com/thefairway/rwa/change/registeruser"
+	"github.com/thefairway/rwa/crypto"
+	"github.com/thefairway/rwa/event"
 )
 
 func TestRegisterUser_Success(t *testing.T) {

@@ -8,10 +8,10 @@ import (
 	"time"
 
 	"github.com/err0r500/fairway"
-	"github.com/err0r500/fairway-template/change"
-	"github.com/err0r500/fairway-template/crypto"
-	"github.com/err0r500/fairway-template/event"
 	"github.com/err0r500/fairway/utils"
+	"github.com/thefairway/rwa/change"
+	"github.com/thefairway/rwa/crypto"
+	"github.com/thefairway/rwa/event"
 )
 
 const emailReleaseDuration = 3 * 24 * time.Hour

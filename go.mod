@@ -1,11 +1,10 @@
-module github.com/err0r500/fairway-template
+module github.com/thefairway/rwa
 
 go 1.25.1
 
 require (
 	github.com/apple/foundationdb/bindings/go v0.0.0-20250911184653-27f7192f47c3
 	github.com/err0r500/fairway v0.0.2
-	github.com/err0r500/fairway/examples/realworldapp v0.0.0-20260227220510-a5fca2d02b57
 	github.com/golang-jwt/jwt/v5 v5.3.0
 )
 

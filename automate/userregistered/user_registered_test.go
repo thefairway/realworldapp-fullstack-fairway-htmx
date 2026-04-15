@@ -7,14 +7,14 @@ import (
 	"time"
 
 	"github.com/err0r500/fairway"
-	"github.com/err0r500/fairway-template/automate"
-	"github.com/err0r500/fairway-template/automate/userregistered"
-	"github.com/err0r500/fairway-template/event"
 	"github.com/err0r500/fairway/dcb"
 	"github.com/err0r500/fairway/testing/given"
 	"github.com/err0r500/fairway/testing/then"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	"github.com/thefairway/rwa/automate"
+	"github.com/thefairway/rwa/automate/userregistered"
+	"github.com/thefairway/rwa/event"
 )
 
 type InMemoryEmailSender struct {
