@@ -1,10 +1,10 @@
 module github.com/thefairway/rwa
 
-go 1.25.1
+go 1.26.2
 
 require (
-	github.com/apple/foundationdb/bindings/go v0.0.0-20250911184653-27f7192f47c3
-	github.com/err0r500/fairway v0.0.2
+	github.com/apple/foundationdb/bindings/go v0.0.0-20260219071659-c9bb8f15361f
+	github.com/err0r500/fairway v0.0.3
 	github.com/golang-jwt/jwt/v5 v5.3.0
 )
 

@@ -1,13 +1,11 @@
-github.com/apple/foundationdb/bindings/go v0.0.0-20250911184653-27f7192f47c3 h1:WZaTKNHCfcw7fWSR6/RKnCldVzvYZC+Y20Su4lffEIg=
-github.com/apple/foundationdb/bindings/go v0.0.0-20250911184653-27f7192f47c3/go.mod h1:OMVSB21p9+xQUIqlGizHPZfjK+SHws1ht+ZytVDoz9U=
+github.com/apple/foundationdb/bindings/go v0.0.0-20260219071659-c9bb8f15361f h1:yRbv3A31BGNR21BdrnCQL8nJ3ZuJ3bak7SxvEVO5UQQ=
+github.com/apple/foundationdb/bindings/go v0.0.0-20260219071659-c9bb8f15361f/go.mod h1:OMVSB21p9+xQUIqlGizHPZfjK+SHws1ht+ZytVDoz9U=
 github.com/avast/retry-go/v4 v4.7.0 h1:yjDs35SlGvKwRNSykujfjdMxMhMQQM0TnIjJaHB+Zio=
 github.com/avast/retry-go/v4 v4.7.0/go.mod h1:ZMPDa3sY2bKgpLtap9JRUgk2yTAba7cgiFhqxY2Sg6Q=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
-github.com/err0r500/fairway v0.0.2 h1:og8kAvV8DnYaLYB5Gc697HiCfc3G1iPGqXIbdZU/dGY=
-github.com/err0r500/fairway v0.0.2/go.mod h1:uxUovyw2iCmnjvs+82TRGFnz7Sr8MEtacu744fP+XeY=
-github.com/err0r500/fairway/examples/realworldapp v0.0.0-20260227220510-a5fca2d02b57 h1:d9+rjNAyHytOlMa7rC7j51IWbmC4Xees6hYiB4UkvfE=
-github.com/err0r500/fairway/examples/realworldapp v0.0.0-20260227220510-a5fca2d02b57/go.mod h1:72LeK6x4hTmEVrhM8mTxC9nhdYyxDTB3EHoBWYmKPEo=
+github.com/err0r500/fairway v0.0.3 h1:xb1qCuNzkpEx0SPf+j5BIQtdi3P/VQsyM4yt0MfENy0=
+github.com/err0r500/fairway v0.0.3/go.mod h1:qRESwr6oh6hsHgoYI6ybtBgIbEiZ63vqbMSEt/tmdVA=
 github.com/gabriel-vasile/mimetype v1.4.12 h1:e9hWvmLYvtp846tLHam2o++qitpguFiYCKbn0w9jyqw=
 github.com/gabriel-vasile/mimetype v1.4.12/go.mod h1:d+9Oxyo1wTzWdyVUPMmXFvp4F9tea18J8ufA774AB3s=
 github.com/go-playground/assert/v2 v2.2.0 h1:JvknZsQTYeFEAhQwI4qEt9cyV5ONwRHC+lYKSsYSR8s=
