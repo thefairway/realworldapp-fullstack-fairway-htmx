@@ -13,7 +13,7 @@ import (
 	"github.com/err0r500/fairway/testing/then"
 	"github.com/stretchr/testify/assert"
 	"github.com/thefairway/rwa/change/registeruser"
-	"github.com/thefairway/rwa/crypto"
+	"github.com/thefairway/rwa/shared/crypto"
 	"github.com/thefairway/rwa/event"
 )
 

@@ -5,7 +5,7 @@ import (
 	"net/http"
 
 	"github.com/err0r500/fairway"
-	"github.com/thefairway/rwa/crypto"
+	"github.com/thefairway/rwa/shared/crypto"
 	"github.com/thefairway/rwa/event"
 	"github.com/thefairway/rwa/view"
 )

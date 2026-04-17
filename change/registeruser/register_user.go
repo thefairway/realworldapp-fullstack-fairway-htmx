@@ -10,7 +10,7 @@ import (
 	"github.com/err0r500/fairway"
 	"github.com/err0r500/fairway/utils"
 	"github.com/thefairway/rwa/change"
-	"github.com/thefairway/rwa/crypto"
+	"github.com/thefairway/rwa/shared/crypto"
 	"github.com/thefairway/rwa/event"
 )
 
